@@ -5,7 +5,7 @@
             "name": "FireFly",
             "includePath": [
                 "${userHome}/.arduino15/packages/esp8266/hardware/esp8266/3.1.2/**",
-                "${workspaceFolder}/src/**"
+                "${workspaceFolder}/firmware/**"
             ],
             "forcedInclude": [
                 "${userHome}/.arduino15/packages/esp8266/hardware/esp8266/3.1.2/cores/esp8266/Arduino.h"
